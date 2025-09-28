@@ -1,0 +1,5 @@
+pyfiglet
+InquirerPy
+google-genai
+google.generativeai
+dotenv
